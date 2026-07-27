@@ -347,26 +347,15 @@ if "reset_mode" not in st.session_state:
 # =========================
 
 if not st.session_state.logged_in:
-
     st.markdown("""
     <style>
-
     [data-testid="stSidebar"] {
-        margin-left: -21rem;
+        display: none;
     }
 
-    </style>
-    """, unsafe_allow_html=True)
-
-else:
-
-    st.markdown("""
-    <style>
-
-    [data-testid="stSidebar"] {
-        margin-left: 0rem;
+    [data-testid="stSidebarCollapsedControl"] {
+        display: none;
     }
-
     </style>
     """, unsafe_allow_html=True)
 
